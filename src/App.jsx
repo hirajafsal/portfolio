@@ -18,13 +18,9 @@ function App() {
   View My Projects
 </button>
 <div className="home-links">
-  <a href="YOUR_GITHUB_URL" target="_blank">
-    GitHub
-  </a>
+  <a href="https://github.com/hirajafsal" target="_blank" rel="noopener noreferrer">GitHub</a>
 
-  <a href="https://www.linkedin.com/in/hiraj-afsal-a-4410b331a/" target="_blank">
-    LinkedIn
-  </a>
+  <a href="https://www.linkedin.com/in/hiraj-afsal-a-4410b331a/" target="_blank">LinkedIn</a>
 
   <a href="/resume/HIRAJ_AFSAL_A - resume .pdf" target="_blank">
     Resume
@@ -173,9 +169,9 @@ function App() {
   <p>Phone: <a href="tel:+919080624755">+91 9080624755</a></p>
 
   <div className="contact-links">
-    <a href="#">GitHub</a>
-    <a
-  href="https://www.linkedin.com/in/hiraj-afsal-a-4410b331a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+    <a href="https://github.com/hirajafsal" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://www.linkedin.com/in/hiraj-afsal-a-4410b331a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   </div>
 </section>
 
