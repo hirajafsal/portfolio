@@ -104,7 +104,7 @@ function App() {
     <strong>Technologies:</strong> Python, OpenCV, Image Processing
   </p>
 
-<a href="#" className="project-button" target="_blank" rel="noopener noreferrer">View Project</a>
+<a href="https://github.com/hirajafsal/uav-fog-enhancement" className="project-button" target="_blank" rel="noopener noreferrer">View Project</a>
 </div>
 
   <div className="project-card">
